@@ -1,5 +1,17 @@
 # @read-frog/extension
 
+## 1.68.4
+
+### Patch Changes
+
+- [#2744](https://github.com/mengxi-ream/read-frog/pull/2744) [`c46d4fd`](https://github.com/mengxi-ream/read-frog/commit/c46d4fd789c8915fec1bf2628df322a91e5cdbfb) Thanks [@ananaBMaster](https://github.com/ananaBMaster)! - feat(subtitles): say how long AI subtitles will take, by the site and the video's length, instead of "estimated 3 min" for every video. Before you ask, the Request AI subtitles row shows the wait, in seconds when it is under a minute (about 10 s for a 1-minute X clip, about 2 min for a 20-minute YouTube video). While they are made, the message on the video counts down, says when they are almost ready, and says so when it takes longer than usual. Short clips get no number, since they are done before it could be read. Accounts that can't use AI subtitles see the plan they need in that spot instead. The row's tooltip now says you can keep watching while they are made
+
+- [#2745](https://github.com/mengxi-ream/read-frog/pull/2745) [`3126e75`](https://github.com/mengxi-ream/read-frog/commit/3126e75572a8f2efb16683f18d18b659e7516a7b) Thanks [@ananaBMaster](https://github.com/ananaBMaster)! - fix(page-translation): keep long pages responsive while bilingual translation fills them in
+
+- [#2748](https://github.com/mengxi-ream/read-frog/pull/2748) [`102a843`](https://github.com/mengxi-ream/read-frog/commit/102a84327f471d2c2d65aead3ae96591f058dab2) Thanks [@ananaBMaster](https://github.com/ananaBMaster)! - feat(popup): bring the Translation Hub button back to the popup header, beside the usage ring. To make room, the header shows only your avatar: click it for the account menu with your name, plan and email. Turning the Translation Hub off in Simple mode still hides the button.
+
+- [#2742](https://github.com/mengxi-ream/read-frog/pull/2742) [`6442517`](https://github.com/mengxi-ream/read-frog/commit/644251777889cc420af61805ca099463427df293) Thanks [@ananaBMaster](https://github.com/ananaBMaster)! - style(options): soften the selected card in the provider and AI action lists
+
 ## 1.68.3
 
 ### Patch Changes
